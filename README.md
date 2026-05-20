@@ -139,12 +139,6 @@ python src/evaluate.py
 
 # 5. Построить все графики
 python src/visualize.py
-
-# 6. Собрать отчёт и презентацию (EN + RU)
-python src/build_report.py        # report_final.docx
-python src/build_report_ru.py     # report_final_ru.docx
-python src/build_slides.py        # presentation_final.pptx
-python src/build_slides_ru.py     # presentation_final_ru.pptx
 ```
 
 ---
@@ -294,11 +288,10 @@ final_project/
 │   ├── wgan_gp.py
 │   ├── train.py
 │   ├── evaluate.py
-│   ├── visualize.py
-│   ├── build_report.py / build_report_ru.py
-│   └── build_slides.py / build_slides_ru.py
-├── report_final.docx       /  report_final_ru.docx
-├── presentation_final.pptx /  presentation_final_ru.pptx
+│   └── visualize.py
+├── report_final_ru.docx
+├── report_final_ru.pdf
+├── presentation_final_ru.pdf
 ├── requirements.txt
 └── README.md
 ```

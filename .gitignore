@@ -63,16 +63,5 @@ results/*.npy
 results/*_log.txt
 results/run_remaining.log
 
-# =============================================================================
-# Kept on purpose (do NOT add these to ignore):
-#   - src/**                              source code
-#   - requirements.txt, README.md         project metadata
-#   - run_remaining.sh                    pipeline driver
-#   - report_final*.docx                  final report (EN + RU)
-#   - presentation_final*.pptx            final deck (EN + RU)
-#   - results/plots/**                    final figures (visual deliverables)
-#   - results/evaluation_metrics.json     headline metrics
-#   - results/*_losses*.csv               per-epoch loss histories
-#   - results/experiment2_latent_dim.csv  experiment 2 W1 results
-#   - results/experiment3_stability.csv   experiment 3 W1 results
-# =============================================================================
+# Course assignment PDF (not part of the deliverable)
+final_project.pdf
